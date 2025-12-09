@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WCP Witness Ceilings and Partition</title>
+  <meta name="description" content="Professional ceiling installation, plastering, and repairs. Free quotes, reliable teams, and a satisfaction guarantee." />
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#1167b1;--muted:#6b7280;--bg:#f7f9fb;--card:#ffffff}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{font-family:'Inter',system-ui,Ariel,Helvetica,sans-serif;margin:0;background:var(--bg);color:#0f1724;line-height:1.5}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:46px;height:46px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#0ea5a6);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin:22px 0}
+    .hero-card{background:var(--card);padding:28px;border-radius:14px;box-shadow:0 6px 18px rgba(13,17,23,0.06)}
+    h1{font-size:28px;margin:0 0 12px}
+    p.lead{color:var(--muted);margin:0 0 18px}
+    .cta{display:flex;gap:12px}
+    .btn{background:var(--accent);color:white;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700;display:inline-block}
+    .btn.ghost{background:transparent;color:var(--accent);border:2px solid rgba(17,103,177,0.12)}
+    .features{display:flex;gap:12px;margin-top:18px}
+    .feature{background:#f1f5f9;padding:10px;border-radius:10px;font-size:14px;color:#123}
+
+    /* services */
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:28px 0}
+    .service{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(13,17,23,0.04)}
+    .service h3{margin:0 0 8px;font-size:16px}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+    .gallery img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+
+    /* pricing */
+    .pricing{display:flex;gap:12px;flex-wrap:wrap}
+    .card{background:var(--card);padding:18px;border-radius:12px;flex:1;min-width:220px;box-shadow:0 6px 18px rgba(13,17,23,0.04)}
+    .price{font-size:22px;font-weight:700;color:var(--accent)}
+
+    /* contact */
+    form{display:grid;gap:10px}
+    input,textarea,select{padding:10px;border-radius:8px;border:1px solid #e6edf3;font-size:14px}
+    label{font-size:13px;color:var(--muted)}
+    .rows{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    footer{margin-top:30px;padding:18px 0;border-top:1px solid #e6edf3;color:var(--muted)}
+
+    /* testimonials and FAQ */
+    .testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+    .testimonial{background:#fff;padding:14px;border-radius:10px}
+    .faq-item{background:#fff;padding:12px;border-radius:8px}
+
+    /* responsive */
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.rows{grid-template-columns:1fr}.hero-card{order:2}}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">PC</div>
+        <div>
+          <div style="font-weight:700">WCP</div>
+          <div style="font-size:12px;color:var(--muted)">Ceiling installation & repair</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>WCP Witness Ceilings and Partition</h1>
+        <p class="lead">Suspended ceilings, plasterboard, cornices, and repairs — we handle residential and commercial projects with a free on-site quote and a workmanship guarantee.</p>
+        <div class="cta">
+          <a class="btn" href="#contact">Request a Free Quote</a>
+          <a class="btn ghost" href="tel:+27123456789">Call: +27 634954316\27 844644942</a>
+        </div>
+
+        <div class="features" aria-hidden="true">
+          <div class="feature">✔️ 5-year warranty</div>
+          <div class="feature">✔️ Licensed & Insured</div>
+          <div class="feature">✔️ Fast turnaround</div>
+        </div>
+
+        <div style="margin-top:22px">
+          <h3 style="margin:0 0 10px">Popular Services</h3>
+          <div class="services">
+            <div class="service"><strong>Suspended Ceilings</strong><div style="color:var(--muted);font-size:13px;margin-top:6px">Acoustic & grid ceilings for offices and homes.</div></div>
+            <div class="service"><strong>Plasterboard</strong><div style="color:var(--muted);font-size:13px;margin-top:6px">New installations, removals, and repairs.</div></div>
+            <div class="service"><strong>Decorative Cornices</strong><div style="color:var(--muted);font-size:13px;margin-top:6px">Classic and modern moulding options.</div></div>
+            <div class="service"><strong>Water Damage Repair</strong><div style="color:var(--muted);font-size:13px;margin-top:6px">Replace damaged sections and repaint.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Quote form">
+        <h2 style="margin-top:0">Get your free quote</h2>
+        <form id="quoteForm">
+          <label for="name">Full name</label>
+          <input id="name" name="name" required placeholder="Your full name" />
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" required placeholder="+27 82 000 0000" />
+          <label for="service">Service required</label>
+          <select id="service" name="service">
+            <option>Suspended ceiling</option>
+            <option>Plasterboard</option>
+            <option>Repairs</option>
+            <option>Other</option>
+          </select>
+          <label for="message">Project details</label>
+          <textarea id="message" name="message" rows="4" placeholder="Briefly describe the job"></textarea>
+          <div style="display:flex;gap:10px;align-items:center;margin-top:8px">
+            <button class="btn" type="submit">Send request</button>
+            <div style="color:var(--muted);font-size:13px">We'll call within 24 hours</div>
+          </div>
+        </form>
+      </aside>
+    </section>
+
+    <section id="pricing">
+      <h2>Pricing examples</h2>
+      <div class="pricing" style="margin-top:12px">
+        <div class="card">
+          <h3>Basic patch & paint</h3>
+          <div class="price">From R450</div>
+          <p style="color:var(--muted)">Small repairs and repainting (per patch)</p>
+        </div>
+        <div class="card">
+          <h3>Plasterboard ceiling</h3>
+          <div class="price">From R50/m²</div>
+          <p style="color:var(--muted)">Supply & install, incl. skimming and sanding</p>
+        </div>
+        <div class="card">
+          <h3>Suspended ceiling (grid)</h3>
+          <div class="price">From R100/m²</div>
+          <p style="color:var(--muted)">Excluding tiles; commercial rates available</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" style="margin-top:22px">
+      <h2>Gallery</h2>
+      <div class="gallery" style="margin-top:10px">
+        <img alt="Installed plasterboard ceiling" src="https://images.unsplash.com/photo-1505691723518-36a59d0a9b6f?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" />
+        <img alt="Suspended acoustic ceiling" src="https://images.unsplash.com/photo-1581579184305-21b6d7d2f8b6?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" />
+        <img alt="Ceiling repair before and after" src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" />
+        <img alt="Decorative cornice" src="https://images.unsplash.com/photo-1523986371872-9d3ba2e2f642?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" />
+      </div>
+    </section>
+
+    <section style="margin-top:22px">
+      <h2>What our customers say</h2>
+      <div class="testimonials" style="margin-top:10px">
+        <div class="testimonial">
+          <strong> MR DUBE.</strong>
+          <p style="color:var(--muted);margin:8px 0">"Fast, clean and reasonably priced. Our lounge looks brand new."</p>
+        </div>
+        <div class="testimonial">
+          <strong>MR SITHOLE</strong>
+          <p style="color:var(--muted);margin:8px 0">"Professional team, showed up on time and finished early. Highly recommend."</p>
+        </div>
+        <div class="testimonial">
+          <strong>L. Dlamini</strong>
+          <p style="color:var(--muted);margin:8px 0">"Handled a tricky water-damage repair perfectly."</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:22px">
+      <h2>FAQ</h2>
+      <div style="display:grid;gap:10px;margin-top:10px">
+        <details class="faq-item"><summary><strong>Do you provide a warranty?</strong></summary><div style="color:var(--muted);margin-top:8px">Yes — we offer a 5-year workmanship warranty on new installations.</div></details>
+        <details class="faq-item"><summary><strong>Are you insured?</strong></summary><div style="color:var(--muted);margin-top:8px">Yes, we carry public liability insurance and comply with safety regulations.</div></details>
+        <details class="faq-item"><summary><strong>Can you work on weekends?</strong></summary><div style="color:var(--muted);margin-top:8px">Yes — weekend work available for large projects with prior arrangement.</div></details>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:22px">
+      <h2>Contact & Bookings</h2>
+      <div class="card" style="margin-top:10px">
+        <div style="display:grid;grid-template-columns:1fr 320px;gap:18px">
+          <div>
+            <form id="contactForm">
+              <div class="rows">
+                <div>
+                  <label for="c_name">Name</label>
+                  <input id="c_name" required />
+                </div>
+                <div>
+                  <label for="c_phone">Phone</label>
+                  <input id="c_phone" required />
+                </div>
+              </div>
+              <label for="c_email">Email (optional)</label>
+              <input id="c_email" type="email" />
+              <label for="c_message">Message</label>
+              <textarea id="c_message" rows="4" placeholder="Where is the property located & brief job details"></textarea>
+              <div style="margin-top:8px">
+                <button class="btn" type="submit">Send booking request</button>
+              </div>
+            </form>
+          </div>
+
+          <aside style="padding:10px">
+            <div style="font-weight:700">Contact</div>
+            <div style="color:var(--muted);margin-top:6px">Phone: 0634954316 / 0844655942<a href="tel:+27634954316">+27634954216</a></div>
+            <div style="color:var(--muted);margin-top:6px">Email: <a href="rumbidzaichisango6@gmail.com">rumbidzaichisango6@gmail.com</a></div>
+            <div style="color:var(--muted);margin-top:12px">Service areas: all over the nation and other countrie</div>
+            <div style="margin-top:12px;font-size:13px;color:var(--muted)">Office hours: Mon–Fri 7:30–17:00</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>© <strong>WCP</strong> — Trusted ceiling installers</div>
+        <div style="color:var(--muted)">Designed with care • <a href="#contact">Request a quote</a></div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Lightweight form handling (demo-only). Replace with server-side integration.
+    function handleForm(e, formName){
+      e.preventDefault();
+      const data = {};
+      new FormData(e.target).forEach((v,k)=>data[k]=v);
+      // basic validation
+      if((data.name===undefined || data.name==='') && document.getElementById('name')){alert('Please enter your name');return}
+      if((data.phone===undefined || data.phone==='') && document.getElementById('phone')){alert('Please enter your phone');return}
+      // show a friendly message
+      alert('Thanks! Your request has been recorded. We will contact you shortly.');
+      e.target.reset();
+    }
+    document.getElementById('quoteForm').addEventListener('submit', (e)=>handleForm(e,'quote'));
+    document.getElementById('contactForm').addEventListener('submit', (e)=>handleForm(e,'contact'));
+  </script>
+</body>
+</html>
